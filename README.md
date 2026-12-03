@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Header Banner (تقدر تغير اللينك بصورة بانر من عندك لو حابب) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=Kareem.H&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20Student%20%26%20AI%20Enthusiast&descAlignY=62&descSize=18" width="100%"/>
 
 <h1>👋 Hi, I'm Kareem.H</h1>
